@@ -10,8 +10,8 @@ export function AuthScreen() {
       {/* Logo and Welcome */}
       <div className="text-center mb-8">
         <div className="w-2 h-2 bg-gradient-to-br from-purple-600 to-pink-600 rounded-3xl mx-auto mb-4 flex items-center justify-center">
-          {/* <svg
-            className="w-12 h-2 text-white"
+          <svg
+            className="w-12 h-12 text-start"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
@@ -22,7 +22,7 @@ export function AuthScreen() {
               strokeWidth={2}
               d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"
             />
-          </svg> */}
+          </svg>
         </div>
         <h1 className="text-gray-900 mb-2">ConnectHub</h1>
         <p className="text-gray-600">
